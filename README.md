@@ -1,6 +1,6 @@
 ## Hi, I'm Saboor 
 
-Focused on becoming a Data Scientist by building projects, breaking things, fixing them, and learning from the process.
+I am becoming a good Data Scientist by building projects in GTM and breaking things, fixing them and learning from the process.
 
 ### Current Stack
 
